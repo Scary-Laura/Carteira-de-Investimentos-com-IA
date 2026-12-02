@@ -1,0 +1,27 @@
+# Segredos — NUNCA comitar
+.streamlit/secrets.toml
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/cache/
+
+# Dados grandes (opcional — decida por arquivo)
+# dados/FINAL_CLUSTERED_DATA.xlsx
